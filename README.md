@@ -236,3 +236,5 @@ Publish, the PHP content management system that its creator discontinued after
 about 18 years, and Open Wide maintained it until 2015. 7x
 (<https://se7enx.com>) maintains it today for Exponential, the continuation of
 that legacy kernel.
+
+**Official status:** Officially Approved for Exponential 6.

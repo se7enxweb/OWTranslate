@@ -13,7 +13,8 @@ class owtranslateInfo
     {
         return array(
             'Name' => "<a href='https://github.com/se7enxweb/OWTranslate'>OWTranslate</a>",
-            'Version' => "1.4",
+            'Version' => "1.5",
+            'Official status' => "Approved",
             'Copyright' => array( "Copyright (C) 2012 - 2015 <a href='http://www.openwide.fr'>Open Wide</a>",
                                   "Copyright (C) 1998 - 2026 7x and the Exponential Foundation" ),
             'Author' => "Open Wide and 7x",
